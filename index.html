@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taskora | My Daily Tasks</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="logo">taskora<span>.</span></div>
+            <p class="date" id="currentDate"></p>
+        </header>
+
+        <section class="welcome">
+            <p class="tagline">YOUR PERSONAL PRODUCTIVITY SPACE</p>
+            <h1>Make today<br> <span>count.</span></h1>
+            <p class="subtitle">
+                Small steps every day lead to big achievements.
+            </p>
+        </section>
+
+        <section class="task-section">
+
+            <div class="task-heading">
+                <div>
+                    <p class="small-heading">YOUR WORKSPACE</p>
+                    <h2>My Tasks</h2>
+                </div>
+
+                <div class="task-count">
+                    <span id="completedCount">0</span> completed
+                </div>
+            </div>
+
+            <div class="input-area">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What needs to be done?"
+                >
+                <button id="addTaskBtn">Add task +</button>
+            </div>
+
+            <div class="progress-area">
+                <div class="progress-info">
+                    <span>Daily progress</span>
+                    <span id="progressText">0%</span>
+                </div>
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <p class="empty-message" id="emptyMessage">
+                Your task list is empty. Add something to get started!
+            </p>
+
+        </section>
+
+        <footer>
+            <p>Designed with intention. Made for progress.</p>
+            <span>© 2026 TASKORA</span>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
